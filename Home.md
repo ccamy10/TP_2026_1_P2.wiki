@@ -1,3 +1,6 @@
 # Problema
 
-Un gimnasio desea un sistema que permite registrar a sus usuarios, crear rutinas de entrenamiento personalizados (por ejemplo: bajar de peso, ganar masa muscular, mejorar condición física). y asignar entrenadores a cada usuario, buscar usuarios, rutinas y entrenadores 
+Un gimnasio desea un sistema que permite registrar a sus usuarios, crear rutinas de entrenamiento personalizados (por ejemplo: bajar de peso, ganar masa muscular, mejorar condición física). y asignar entrenadores a cada usuario, buscar usuarios, rutinas y entrenadores.
+
+** Contenido de la documentación **
+1. [Análisis del problema](https://github.com/ccamy10/TP_2026_1_P2/wiki/1_Analisis_Problema)
