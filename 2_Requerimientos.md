@@ -25,5 +25,5 @@
 * Debe incluir pruebas unitarias para los casos principales.
 
 
-## Entradas y Salidas
+# Entradas y Salidas
 <img width="1024" height="768" alt="Grafico Tabla Comparativa Creativa Multicolor" src="https://github.com/user-attachments/assets/889ec321-85cd-4f5f-94f1-a2a383b9fb88" />
